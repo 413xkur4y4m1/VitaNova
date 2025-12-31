@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "306200966718",
+    "firebase_url": "https://andreexam-default-rtdb.firebaseio.com",
+    "project_id": "andreexam",
+    "storage_bucket": "andreexam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306200966718:android:fa2726a5f019b5eb0cc36f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcvy_JIRLtC7voFdkRIOS9lToclE4oQ_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
