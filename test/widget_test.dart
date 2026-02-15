@@ -7,23 +7,21 @@
 
 // tree, read text, and verify that the values of widget properties are correct.
 
+import 'package:barberia_demo/config/app_config.dart';
+import 'package:barberia_demo/screens/auth/login_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:vita_nova/main.dart';
-
 void main() {
-  testWidgets('Renders HomeScreen correctly', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const VitaNovaApp());
+  testWidgets('Renders LoginScreen correctly', (WidgetTester tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: LoginScreen(),
+      ),
+    );
 
-    // Verify that the AppBar title is rendered.
-    expect(find.text('VITA-NOVA'), findsOneWidget);
-
-    // Verify that the main welcome text is present.
-    expect(find.text('Bienvenido a VITA-NOVA'), findsOneWidget);
-
-    // Verify the search bar is present
-    expect(find.byType(TextField), findsOneWidget);
+    expect(find.text(AppConfig.appName), findsOneWidget);
+    expect(find.text('Iniciar sesion'), findsOneWidget);
+    expect(find.byType(TextField), findsNWidgets(2));
   });
 }
